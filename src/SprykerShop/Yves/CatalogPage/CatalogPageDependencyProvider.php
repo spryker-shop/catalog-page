@@ -203,6 +203,8 @@ class CatalogPageDependencyProvider extends AbstractBundleDependencyProvider
     }
 
     /**
+     * @api
+     *
      * @return array<string>
      */
     protected function getCatalogPageWidgetPlugins(): array

@@ -39,7 +39,8 @@
         "spryker/permission": "If you want to use permissions plugins.",
         "spryker/silex": "Use this module when using plugins that need Silex dependencies.",
         "spryker-shop/asset-widget": "If you want to use components from module AssetWidget",
-        "spryker-shop/traceable-event-widget": "If you want the products to carry their tracking details (ProductTrackingDetailsWidget) for the traceable events."
+        "spryker-shop/traceable-event-widget": "If you want the products to carry their tracking details (ProductTrackingDetailsWidget) for the traceable events.",
+        "spryker-feature/product-experience-management": "If you want to show the customer item number in the search suggestions (customer-item-number-suggestion-product molecule)."
     },
     "autoload": {
         "psr-4": {

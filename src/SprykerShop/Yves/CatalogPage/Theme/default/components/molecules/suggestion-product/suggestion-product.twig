@@ -45,6 +45,12 @@
         <span class="col col--sm-9 spacing spacing--inner">
             {{ data.title }}
 
+            {% include molecule('customer-item-number-suggestion-product', 'ProductExperienceManagement') ignore missing with {
+                data: {
+                    customerItemNumber: data.product.customer_item_number | default(null),
+                },
+            } only %}
+
             {% if can('SeePricePermissionPlugin') %}
                 {% include molecule('money-price') with {
                     data: {
